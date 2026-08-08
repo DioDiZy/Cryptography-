@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptography</title>
+</head>
+
+<body>
+
+    <h1>Cryptography</h1>
+
+    <!-- ENCRYPT -->
+    <h2>Encrypt</h2>
+
+    <form action="/encrypt" method="post">
+
+        <label for="plaintext">
+            Masukkan teks untuk dienkripsi
+        </label>
+
+        <br>
+
+        <textarea
+            id="plaintext"
+            name="plaintext"
+            cols="30"
+            rows="10"
+            required
+        ></textarea>
+
+        <br>
+
+        <button type="submit">
+            Encrypt
+        </button>
+
+    </form>
+
+
+    <br><br>
+
+
+    <!-- DECRYPT -->
+    <h2>Decrypt</h2>
+
+    <form action="/decrypt" method="post">
+
+        <label for="encrypted_text">
+            Masukkan teks terenkripsi
+        </label>
+
+        <br>
+
+        <textarea
+            id="encrypted_text"
+            name="encrypted_text"
+            cols="30"
+            rows="10"
+            required
+        ></textarea>
+
+        <br>
+
+        <button type="submit">
+            Decrypt
+        </button>
+
+    </form>
+
+</body>
+</html>
